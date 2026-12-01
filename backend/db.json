@@ -1,0 +1,37 @@
+{
+  "newsletter": [
+    {
+      "id": "_TgGupNbYoY",
+      "email": "joao.marcos@gmail.com"
+    },
+    {
+      "email": "developerpro350@gmail.com",
+      "id": "NkhvZlVH-Rw"
+    }
+  ],
+  "produtos": [
+    {
+      "id": "gKUPUgGpx1Y",
+      "nome": "Camisa Palmeiras 2026",
+      "slug": "camisa-palmeiras-2026",
+      "preco": 349.9,
+      "estoque": 20,
+      "marca": "Puma",
+      "modelo": "Torcedor Masculina",
+      "descricao": "Camisa oficial do Palmeiras, verde, com escudo bordado.",
+      "capa": "https://picsum.photos/seed/palmeiras/600/400"
+    },
+    {
+      "nome": "Porsche GT3 Rs (miniatura colecionável)",
+      "slug": "porsche-gt3-rs-miniatura",
+      "preco": 299.9,
+      "estoque": 10,
+      "marca": "Mattel",
+      "modelo": "Miniatura",
+      "descricao": "Miniatura colecionável",
+      "capa": "https://cdn.awsli.com.br/800x800/2234/2234612/produto/221154449/screen-shot-2023-ytlf4sqfbi.png",
+      "id": "oUjJbjTfVPY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
